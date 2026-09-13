@@ -1,0 +1,27 @@
+# License and Creator Permissions
+
+## End-user permission
+
+You may download the official, unmodified release of Andy's Salvage Table from its official CurseForge or authorized GitHub project page and install, activate, and use it in personal single-player worlds, multiplayer worlds, Realms, and compatible Bedrock servers.
+
+This permission includes Minecraft's normal automatic delivery of the official, unmodified add-on to players joining a world, Realm, or server where it is active. It does not permit offering the add-on file separately or distributing it as part of a world download, modpack, bundle, mirror, archive, or server download.
+
+## Content-creator permission
+
+Content creators may use an official, unmodified release of Andy's Salvage Table in original gameplay videos, livestreams, screenshots, tutorials, reviews, showcases, articles, guides, social posts, and other original content, including monetized content.
+
+Credit to **AndyTheMakerMC** and a link to the official CurseForge project page are appreciated whenever practical. This permission covers display of normal gameplay and commentary; it does not grant permission to redistribute, modify, extract, or republish the add-on or its assets.
+
+## License — All Rights Reserved
+
+**All Rights Reserved. Copyright © 2026 Andy / AndyTheMakerMC.**
+
+You may not redistribute, reupload, rehost, mirror, resell, sublicense, bundle, repackage, modify and publish, translate, adapt, decompile, disassemble, reverse engineer, extract, or reuse the add-on, its source code, scripts, documentation, branding, textures, models, pack icons, or promotional artwork without prior written permission from the copyright holder.
+
+You may not create derivative works or incorporate any portion of the project into another add-on, Behavior Pack, Resource Pack, application, product, modpack, download, or project without prior written permission. The end-user and content-creator permissions above are limited permissions; they do not transfer ownership or grant redistribution rights.
+
+The promotional artwork is original AI-assisted concept artwork directed for this project. It is not an in-game screenshot.
+
+Minecraft is a trademark of Microsoft Corporation. This project is not affiliated with, endorsed by, sponsored by, or associated with Microsoft or Mojang Studios.
+
+The repository's [LICENSE.md](https://github.com/CharlesJGantt/Andys-Salvage-Table/blob/main/LICENSE.md) is the controlling license text.

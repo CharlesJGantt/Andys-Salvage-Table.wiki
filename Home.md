@@ -8,6 +8,12 @@
 
 Andy's Salvage Table is a workstation that reverses crafting. Put a crafted item in and it shows you exactly what you will get back before you commit to anything, then hands it over. What comes back is drawn from Minecraft's own crafting recipes, so a Chest returns planks and a Diamond Pickaxe returns diamonds and a stick — minus a share lost in the breaking down, and less again if the item is damaged. It works by hand for a single item, and as a farm once you want it to.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/stack-of-observers-salvage-showing-percentage.jpg" alt="A stack of 64 Observers previewed in the Salvage Table, returning 288 Cobblestone, 48 Quartz and 96 Redstone at 75% recovery" width="600">
+</p>
+
+_Every salvage is priced before you commit: the exact stacks, the exact counts, and the rate they came from._
+
 ## In this wiki
 
 - **[Getting Started](Getting-Started)** — install, activate, and salvage your first item.

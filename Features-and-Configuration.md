@@ -168,10 +168,6 @@ Crouch with an empty hand and use the table → **Automation** to switch it.
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-in-world.jpg" alt="A Salvage Table fed by a hopper, with an output chest below and a reject chest to the side" width="700">
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/rejected-items-chest-attached-no-hopper-needed.jpg" alt="A reject chest attached straight to the side of a Salvage Table, with no hopper needed" width="700">
-</p>
-
 ## Reject side
 
 **What it does:** Chooses whether refused items leave through the table's left or right face. The opposite side becomes an input.
@@ -189,7 +185,7 @@ Crouch with an empty hand and use the table → **Reject side**. The menu closes
 **Edge cases and limits:** Changing it does not move anything already sitting in the old reject container.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-in-world.jpg" alt="The reject chest sits on one side; inputs and the output chest take the other faces" width="700">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/rejected-items-chest-attached-no-hopper-needed.jpg" alt="A reject chest attached straight to the side of a Salvage Table, with no hopper needed" width="700">
 </p>
 
 ## Show which side is which

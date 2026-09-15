@@ -2,7 +2,7 @@
 
 ## Import and activate
 
-1. Download `Andys_Salvage_Table_0.7.15.mcaddon` from the [official CurseForge project page](https://www.curseforge.com/minecraft-bedrock/addons/andys-salvage-table).
+1. Download `Andys_Salvage_Table_0.7.17.mcaddon` from the [official CurseForge project page](https://www.curseforge.com/minecraft-bedrock/addons/andys-salvage-table).
 2. Open the `.mcaddon` with Minecraft Bedrock and wait for both packs to import.
 3. Create a world or edit the intended existing world.
 4. Activate **Andy's Salvage Table [BP]** under Behavior Packs.

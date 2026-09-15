@@ -52,11 +52,23 @@ These are situational. The Recovery % readout always says which one applies.
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/tuff-bricks-salvage.jpg" alt="64 Tuff Bricks previewed in the Salvage Table" width="600">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/cartography-table-salvage.jpg" alt="A Cartography Table previewed in the Salvage Table" width="600">
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/cartography-table-salvage-show-percentage.jpg" alt="The same Cartography Table with its Recovery % breakdown" width="600">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/soul-flame-campfire-salvage.jpg" alt="A Soul Campfire previewed in the Salvage Table" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/soul-flame-campfire-salvage-showing-percentage.jpg" alt="The same Soul Campfire with its Recovery % breakdown" width="600">
 </p>
 
 **Compaction recipes are included.** A Diamond Block salvages into roughly two Diamonds — but a Crafting Table gives you all nine back for free. Check the preview before you do this; the table will not stop you.

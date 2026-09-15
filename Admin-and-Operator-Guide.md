@@ -16,6 +16,14 @@ There are three ways in, and they have a fixed precedence: **shipped defaults, t
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-world-settings.jpg" alt="Andy's Salvage Table world settings form" width="600">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-settings-menu-2.jpg" alt="The rest of the world settings menu" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-settings-menu-3.jpg" alt="The world settings menu, scrolled to the end" width="600">
+</p>
+
 ## The operator menu, screen by screen
 
 The **World owner settings** menu opens on a summary — the add-on version, the current master switches, the speed ceiling, how many salvage recipes are loaded, how many came from other add-ons, how many tables have saved settings, and which settings you have overridden. Underneath it are ten buttons.
@@ -47,6 +55,10 @@ Every table that has been configured remembers its settings against its position
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-master-switches-menu-1.jpg" alt="The Master switches group" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-master-switches-menu-2.jpg" alt="The remaining master switches" width="600">
 </p>
 
 The five switches that decide whether the add-on does anything at all. Everything else in this guide is tuning; these are on or off.
@@ -193,6 +205,10 @@ Three things a salvage destroys and cannot give back. All three are protected by
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-what-may-be-salvaged-menu-1.jpg" alt="The eight category switches" width="600">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-what-may-be-salvaged-menu-2.jpg" alt="The remaining category switches" width="600">
+</p>
+
 Eight world-wide switches over classes of item. A category switched off here cannot be salvaged anywhere in the world, whatever an individual machine's filter says — the machine's **Categories** screen shows it as `locked off` and refuses to toggle it.
 
 ### Armor may be salvaged (`category.armor`)
@@ -317,6 +333,10 @@ The performance controls. If Salvage Tables are costing you tick time, this is t
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-recovery-rates-menu-1.jpg" alt="The seven recovery rate sliders" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/world-recovery-rates-menu-2.jpg" alt="The remaining recovery rate sliders" width="600">
 </p>
 
 Seven numbers, one per value tier, each between 0 and 1. These are the precise version of `strict_economy` — use them when halving everything is too coarse. All seven are set from the operator menu's slider or from the console; none has a gear-menu toggle.

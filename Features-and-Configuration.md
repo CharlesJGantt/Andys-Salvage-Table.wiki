@@ -113,6 +113,18 @@ One quirk worth knowing about crouch-clicking: the first crouch-click against a 
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-settings-menu.jpg" alt="The Salvage Table settings menu, showing automation, filter, speed and redstone" width="600">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-main-menu-2.jpg" alt="The machine menu, continued: reject side, face markers, and passthrough" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-main-menu-3.jpg" alt="The machine menu, continued: filter, item exceptions, speed and redstone" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-main-menu-4.jpg" alt="The machine menu, continued: safety, recent rejections, preferences and reset" width="600">
+</p>
+
 ## Salvage by hand
 
 **What it does:** A list of everything in your own inventory that has a salvage recipe, with a per-item preview, a quantity slider, and a confirm step. It reads your inventory rather than the table's Item slot.
@@ -255,6 +267,10 @@ Crouch with an empty hand and use the table → **Filter** → choose a preset. 
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/filter-presets-menu-1.jpg" alt="The Filter preset screen" width="600">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/filter-presets-menu-2.jpg" alt="The remaining filter presets" width="600">
+</p>
+
 ## Categories
 
 **What it does:** Eight individual switches — Armor, Tools, Weapons, Building blocks, Redstone components, Rails/boats/minecarts, Storage blocks, and Utility and decorative items — for a table whose filter is set to **Custom**.
@@ -293,6 +309,10 @@ Crouch with an empty hand and use the table → **Filter** → **Custom** → **
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/item-exceptions-menu-1.jpg" alt="The Item exceptions screen, showing the never-salvage and always-salvage lists" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/item-exceptions-menu-2.jpg" alt="The Item exceptions screen with both lists populated" width="600">
 </p>
 
 ## Speed
@@ -340,6 +360,10 @@ Crouch with an empty hand and use the table → **Redstone**.
 </p>
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/redstone-menu-2.jpg" alt="The three redstone modes" width="600">
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/salvage-table-powered-with-repeater.jpg" alt="A repeater aimed at the table: it powers the table without locking the hopper underneath" width="700">
 </p>
 
@@ -375,6 +399,10 @@ Crouch with an empty hand and use the table → **Safety**. Two buttons, each sh
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/enchanted-diamond-sword-salvage-percentage-enchant-warning.jpg" alt="An enchanted Diamond Sword previewed, warning that the enchantments will be destroyed" width="600">
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/enchanted-diamond-sword-salvage.jpg" alt="An enchanted Diamond Sword in the Item slot, before the warning is read" width="600">
 </p>
 
 ## Recent rejections
@@ -468,6 +496,10 @@ Crouch with an empty hand and use any table → **World owner settings**. Every 
 **Unlocks when:** you first obtain a Grindstone or a Stonecutter.
 
 **What it produces:** One Salvage Table. It is a normal block — mine it with a pickaxe and it drops itself, though its settings are not carried with it.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CharlesJGantt/Andys-Salvage-Table/main/images/crafting-recipe.jpg" alt="The Salvage Table crafting recipe in a Crafting Table" width="600">
+</p>
 
 ## Settings and defaults
 

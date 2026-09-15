@@ -4,7 +4,7 @@
 
 # Andy's Salvage Table Wiki
 
-**Current version:** 0.7.15
+**Current version:** 0.7.17
 
 Andy's Salvage Table is a workstation that reverses crafting. Put a crafted item in and it shows you exactly what you will get back before you commit to anything, then hands it over. What comes back is drawn from Minecraft's own crafting recipes, so a Chest returns planks and a Diamond Pickaxe returns diamonds and a stick — minus a share lost in the breaking down, and less again if the item is damaged. It works by hand for a single item, and as a farm once you want it to.
 
